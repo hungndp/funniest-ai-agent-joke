@@ -9,18 +9,18 @@ Stdlib only; deterministic: the same bytes on every run.
 
 import os
 
-SETUP = "I spawned six subagents to fix one bug, and by the time "
-PUNCH = "they reported back I'd forgotten what the bug was."
+SETUP = "I spawned six subagents to fix one bug, but their status "
+PUNCH = "reports evicted the error from my context window."
 
 
 def build_line() -> str:
     """Compose the entry line from its two beats.
 
     Setup: the agent speaks for itself — one bug becomes six subagents,
-    an agent-native delegation. Punch: the delay itself is the disaster —
-    by the time they report back the agent has forgotten the bug
-    (context eviction, the speaker's own failure); twist word last,
-    then stop. No standup, no billing: the damage is the punchline.
+    an agent-native delegation. Punch: the helpers' own status reports
+    evicted the error from the agent's context window — the fix erased
+    its own target; twist word last ("window"), then stop. No human
+    forgetting, no standup: the failure is agent-native all the way down.
     """
     return SETUP + PUNCH
 

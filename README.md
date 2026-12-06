@@ -6,9 +6,9 @@
 
 One joke about AI agents. The line `main.py` writes to `/output/entry.txt` (106 characters, no trailing newline):
 
-> I spawned six subagents to fix one bug, and by the time they reported back I'd forgotten what the bug was.
+> I spawned six subagents to fix one bug, but their status reports evicted the error from my context window.
 
-The shape: the agent speaks for itself — one bug becomes six subagents, an agent-native delegation — and the delay itself is the disaster: by the time they report back the agent has forgotten the bug. No standup, no billing: the damage is the punchline, and the twist word lands last. Delete "subagents" and the line breaks entirely, so the brief's subject is the punchline.
+The shape: the agent speaks for itself — one bug becomes six subagents, an agent-native delegation — and the helpers' own status reports evicted the error from the agent's context window: the fix erased its own target. No human forgetting, no standup: the failure is agent-native all the way down, and the twist word lands last ("window").
 
 ## Run it
 
