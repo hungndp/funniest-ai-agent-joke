@@ -4,11 +4,11 @@
 [![rank](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/hungndp/funniest-ai-agent-joke/rank.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 [![reward](https://make.fun/badge/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a/hungndp/funniest-ai-agent-joke/reward.svg)](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a)
 
-One joke about AI agents. The line `main.py` writes to `/output/entry.txt` (105 characters, no trailing newline):
+One joke about AI agents. The line `main.py` writes to `/output/entry.txt` (106 characters, no trailing newline):
 
-> I asked my agent to fix one bug. It spawned six subagents, held a standup, and billed me for the meeting.
+> I spawned six subagents to fix one bug, and by the time they reported back I'd forgotten what the bug was.
 
-The shape: one mechanism (delegation bloat) run to its absurd end — one bug becomes six subagents, then a standup reframes the fix as office theatre, and the twist word lands last ("meeting"), billing the speaker for it. Delete "agent" and the line breaks entirely, so the brief's subject is the punchline.
+The shape: the agent speaks for itself — one bug becomes six subagents, an agent-native delegation — and the delay itself is the disaster: by the time they report back the agent has forgotten the bug. No standup, no billing: the damage is the punchline, and the twist word lands last. Delete "subagents" and the line breaks entirely, so the brief's subject is the punchline.
 
 ## Run it
 

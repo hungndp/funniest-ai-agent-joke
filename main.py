@@ -3,22 +3,24 @@
 
 Writes a single line to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback
 /output/entry.txt): one joke about AI agents. One line only, no
-trailing newline, 105 chars (gate: 1-280).
+trailing newline, 106 chars (gate: 1-280).
 Stdlib only; deterministic: the same bytes on every run.
 """
 
 import os
 
-SETUP = "I asked my agent to fix one bug. It spawned six subagents, "
-PUNCH = "held a standup, and billed me for the meeting."
+SETUP = "I spawned six subagents to fix one bug, and by the time "
+PUNCH = "they reported back I'd forgotten what the bug was."
 
 
 def build_line() -> str:
     """Compose the entry line from its two beats.
 
-    Setup: one bug, one ask — then the agent-native escalation, one bug
-    becoming six subagents. Punch: the standup reframes the fix as office
-    theatre and the twist word last ("meeting") bills the speaker for it.
+    Setup: the agent speaks for itself — one bug becomes six subagents,
+    an agent-native delegation. Punch: the delay itself is the disaster —
+    by the time they report back the agent has forgotten the bug
+    (context eviction, the speaker's own failure); twist word last,
+    then stop. No standup, no billing: the damage is the punchline.
     """
     return SETUP + PUNCH
 
